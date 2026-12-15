@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<defs>
+<pattern id="arches" width="80" height="160" patternUnits="userSpaceOnUse" y="215"><rect width="80" height="160" fill="#edc398"/><path d="M9 160V55a31 31 0 0 1 62 0v105" fill="#263353"/><path d="M21 160V55a31 31 0 0 1 23-30Q9 27 9 55V160" fill="#a86e50"/></pattern>
+<g id="tree"><path d="M0 310Q-87 296 0 0Q91 299 0 310" fill="#1c5050"/><path d="M0 320V80" stroke="#172a3d" stroke-width="7"/></g>
+</defs>
+<rect width="1200" height="440" fill="#cadeda"/><circle cx="804" cy="116" r="98" fill="#fff1cb"/>
+<path d="M0 211Q145 78 394 174T830 168T1200 95V341H0" fill="#739e9a"/>
+<path d="M0 222l77-71h1051l72 71" fill="#ae684b"/><path d="M0 215h1200v155H0z" fill="url(#arches)"/>
+<path d="M490 373V130h220v243" fill="#f6ddb4"/><path fill="#364867" d="M460 145 600 60l140 85z"/><path fill="#cb8352" d="M489 134 600 72l111 62z"/>
+<path d="M524 368V215h152v153" fill="#15263e"/><path d="M500 189h200M0 215h490m220 0h490M0 368h1200" stroke="#f7dfb3" stroke-width="12"/>
+<path stroke="#c28b61" stroke-width="17" d="M511 196v172m37-172v172m104-172v172m37-172v172"/>
+<path fill="#f4d293" d="M559 75q0-39 41-51 41 12 41 51z"/><path d="M600 30V2" stroke="#172a3d" stroke-width="4"/>
+<path fill="#417b6b" d="M0 377h1200v64H0z"/><path fill="#e3b279" d="M488 370h224l283 70H205z"/>
+<use href="#tree" x="85" y="88"/><use href="#tree" x="183" y="119"/><use href="#tree" x="1015" y="83"/><use href="#tree" x="1111" y="54"/>
+<path fill="none" stroke="#273752" stroke-width="4" d="M306 73q16-10 30 4 9-19 27-16m-98 38q12-9 24 3 8-16 21-14m91-46q12-8 22 3 8-17 20-12"/>
+</svg>

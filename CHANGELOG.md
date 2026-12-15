@@ -4,6 +4,14 @@ All notable changes to Academia are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] — 2026-12-15
+
+* Choose one of six education designs with distinct homepages, navigation, footers and 28 supporting pages.
+* Preview your own name, logo, colours, type and main action on desktop or mobile. Choose sections or a single-page site.
+* Add up to three optional subject-specific examples using posts or Academia Library. Existing courses stay in place.
+* Edit pages directly from Finish your website. Undo the latest setup before editing. Repeated submissions do not duplicate pages.
+* Keep the editable course overview separate when a plugin owns the course archive.
+
 ## 1.1.1
 
 - Update requests no longer name the site. WordPress's default User-Agent carries the site address; the update check and core's package download to updates.colorlib.com now send only the theme and WordPress versions, so the one-way site identifier is the only thing that tells installs apart.

@@ -12,7 +12,7 @@
  */
 
 
-$academia_course = function_exists( 'academia_normalise_course' )
+$academia_course = get_post() && function_exists( 'academia_normalise_course' )
 	? academia_normalise_course( get_post(), academia_course_source() )
 	: array();
 ?>

@@ -26,7 +26,7 @@ def course_header():
     header works whether the data is ours, an LMS's or a plain post's.
     """
     prelude = """
-$academia_course = function_exists( 'academia_normalise_course' )
+$academia_course = get_post() && function_exists( 'academia_normalise_course' )
 	? academia_normalise_course( get_post(), academia_course_source() )
 	: array();
 """

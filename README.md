@@ -5,6 +5,12 @@ providers — with a course catalogue people can actually search.
 
 ![Academia](screenshot.png)
 
+## Launch a site
+
+Open **Appearance → Starter Sites**, preview a design, enter a public email or booking URL and choose **Publish starter site**. Each design includes a home page and its own programme, people and contact pages. Select a one-page layout for a shorter launch. **Finish your website** links to the block editor and offers Undo until the setup changes.
+
+The free theme works on its own. Optional examples become posts in Courses or course entries if Academia Library is active. The course browser appears on the programme overview once courses exist.
+
 ## What is in here
 
 ```
@@ -15,7 +21,7 @@ academia/
 ├── inc/
 │   ├── courses.php         reads course data from any of five sources
 │   ├── front-page-setup.php
-│   ├── starter-sites.php   the six one-click looks
+│   ├── starter-sites.php   the six education designs
 │   ├── forms.php           renders whichever form plugin is active
 │   ├── scheme.php          visitor light/dark
 │   ├── plugin-notice.php   the (dismissible) plugin recommendation

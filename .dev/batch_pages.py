@@ -63,33 +63,7 @@ PAGES = {
 # --------------------------------------------------------------------------
 # Demo home pages, one per starter site
 # --------------------------------------------------------------------------
-DEMOS = {
-    "demo-academy": ("Demo: online academy", [
-        "hero-academy", "accreditation", "benefits", "courses-featured",
-        "subjects", "stats", "testimonials", "pricing", "faq", "cta-enrol",
-    ]),
-    "demo-university": ("Demo: university", [
-        "hero-university", "accreditation", "subjects", "courses-featured",
-        "stats", "instructors", "outcomes", "admissions-steps", "cta-enrol",
-    ]),
-    "demo-school": ("Demo: school", [
-        "hero-school", "benefits", "subjects", "instructors",
-        "testimonials", "admissions-steps", "faq", "cta-enrol",
-    ]),
-    "demo-bootcamp": ("Demo: bootcamp", [
-        "hero-bootcamp", "outcomes", "course-curriculum", "instructors",
-        "stats", "testimonials", "pricing", "faq", "cta-enrol",
-    ]),
-    "demo-language": ("Demo: language school", [
-        "hero-language", "benefits", "courses-featured", "subjects",
-        "instructors", "testimonials", "pricing", "cta-enrol",
-    ]),
-    "demo-studio": ("Demo: arts studio", [
-        "hero-studio", "about-split", "courses-featured", "instructors",
-        "testimonials", "pricing", "contact-split", "cta-enrol",
-    ]),
-}
-
+import education
 
 # --------------------------------------------------------------------------
 # Footers
@@ -252,18 +226,7 @@ def main():
         )
         print("  %s (%d sections)" % (slug, len(sections)))
 
-    print("demo homes:")
-    for slug, (title, sections) in DEMOS.items():
-        write_pattern(
-            slug,
-            title=title,
-            cats="academia_page, academia",
-            keywords="demo, home, starter",
-            desc="%s — the home page a starter site builds." % title,
-            body=compose(sections),
-            inserter=False,
-        )
-        print("  %s (%d sections)" % (slug, len(sections)))
+    education.generate()
 
     print("footers:")
     for slug, (title, body) in FOOTERS.items():

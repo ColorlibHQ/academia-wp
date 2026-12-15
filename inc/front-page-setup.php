@@ -12,7 +12,7 @@
  *   add_filter( 'academia_auto_setup_front_page', '__return_false' );
  *
  * @package Academia
- * @since   2.0.0
+ * @since   1.0.0
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -294,8 +294,8 @@ function academia_front_page_notices() {
 				'<div class="notice notice-success is-dismissible"><p><strong>%1$s</strong> %2$s</p><p><a class="button button-primary" href="%3$s">%4$s</a> <a class="button" href="%5$s">%6$s</a> <a class="button" href="%7$s">%8$s</a></p></div>',
 				esc_html__( 'Academia is ready.', 'academia' ),
 				esc_html__( 'A "Home" page with the Academia landing page and a "Blog" page were created and assigned in Settings → Reading. Everything on the front page is editable as normal page content.', 'academia' ),
-				esc_url( home_url( '/' ) ),
-				esc_html__( 'View front page', 'academia' ),
+				esc_url( academia_setup_url() ),
+				esc_html__( 'Choose a starter site', 'academia' ),
 				esc_url( get_edit_post_link( absint( $state['home'] ) ) ),
 				esc_html__( 'Edit front page', 'academia' ),
 				esc_url( admin_url( 'site-editor.php' ) ),

@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Academia 1.1.1\n"
+"Project-Id-Version: Academia 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/academia\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-11T13:53:53+00:00\n"
+"POT-Creation-Date: 2026-12-15T09:22:17+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: academia\n"
@@ -39,150 +39,150 @@ msgstr ""
 msgid "https://colorlib.com/"
 msgstr ""
 
-#: functions.php:85
+#: functions.php:86
 msgid "Ghost"
 msgstr ""
 
-#: functions.php:86
+#: functions.php:87
 msgid "Squared"
 msgstr ""
 
-#: functions.php:89
+#: functions.php:90
 msgid "Checklist"
 msgstr ""
 
-#: functions.php:90
+#: functions.php:91
 msgid "Dashed"
 msgstr ""
 
-#: functions.php:91
+#: functions.php:92
 msgid "Numbered steps"
 msgstr ""
 
-#: functions.php:92
+#: functions.php:93
 msgid "Two columns"
 msgstr ""
 
-#: functions.php:95
+#: functions.php:96
 msgid "Framed"
 msgstr ""
 
-#: functions.php:96
+#: functions.php:97
 msgid "Browser"
 msgstr ""
 
-#: functions.php:97
+#: functions.php:98
 msgid "Device"
 msgstr ""
 
-#: functions.php:100
+#: functions.php:101
 msgid "Testimonial"
 msgstr ""
 
-#: functions.php:103
+#: functions.php:104
 msgid "FAQ card"
 msgstr ""
 
-#: functions.php:106
+#: functions.php:107
 msgid "Scroll rail"
 msgstr ""
 
-#: functions.php:134
+#: functions.php:135
 msgctxt "Block pattern category"
 msgid "Academia"
 msgstr ""
 
-#: functions.php:135
+#: functions.php:136
 msgid "Every Academia section."
 msgstr ""
 
-#: functions.php:138
+#: functions.php:139
 msgctxt "Block pattern category"
 msgid "Academia: headers"
 msgstr ""
 
-#: functions.php:139
+#: functions.php:140
 msgid "Page openings and hero sections."
 msgstr ""
 
-#: functions.php:142
+#: functions.php:143
 msgctxt "Block pattern category"
 msgid "Academia: courses"
 msgstr ""
 
-#: functions.php:143
+#: functions.php:144
 msgid "Course grids, categories, curriculum and enrolment."
 msgstr ""
 
-#: functions.php:146
+#: functions.php:147
 msgctxt "Block pattern category"
 msgid "Academia: people"
 msgstr ""
 
-#: functions.php:147
+#: functions.php:148
 msgid "Instructors, staff and student stories."
 msgstr ""
 
-#: functions.php:150
+#: functions.php:151
 msgctxt "Block pattern category"
 msgid "Academia: proof"
 msgstr ""
 
-#: functions.php:151
+#: functions.php:152
 msgid "Results, accreditation, testimonials and statistics."
 msgstr ""
 
-#: functions.php:154
+#: functions.php:155
 msgctxt "Block pattern category"
 msgid "Academia: pricing"
 msgstr ""
 
-#: functions.php:155
+#: functions.php:156
 msgid "Tuition, plans and enrolment terms."
 msgstr ""
 
-#: functions.php:158
+#: functions.php:159
 msgctxt "Block pattern category"
 msgid "Academia: campus"
 msgstr ""
 
-#: functions.php:159
+#: functions.php:160
 msgid "About the institution, facilities, events and contact."
 msgstr ""
 
-#: functions.php:162
+#: functions.php:163
 msgctxt "Block pattern category"
 msgid "Academia: calls to action"
 msgstr ""
 
-#: functions.php:163
+#: functions.php:164
 msgid "Enrolment prompts, prospectus requests and newsletters."
 msgstr ""
 
-#: functions.php:166
+#: functions.php:167
 msgctxt "Block pattern category"
 msgid "Academia: content"
 msgstr ""
 
-#: functions.php:167
+#: functions.php:168
 msgid "Text, media and FAQ sections."
 msgstr ""
 
-#: functions.php:170
+#: functions.php:171
 msgctxt "Block pattern category"
 msgid "Academia: utility"
 msgstr ""
 
-#: functions.php:171
+#: functions.php:172
 msgid "Headers, footers and small parts."
 msgstr ""
 
-#: functions.php:174
+#: functions.php:175
 msgctxt "Block pattern category"
 msgid "Academia: pages"
 msgstr ""
 
-#: functions.php:175
+#: functions.php:176
 msgid "Whole-page starters."
 msgstr ""
 
@@ -211,7 +211,7 @@ msgid "Posts"
 msgstr ""
 
 #. translators: %d: number of minutes.
-#: inc/courses.php:414
+#: inc/courses.php:415
 #, php-format
 msgid "%d min read"
 msgid_plural "%d min read"
@@ -219,130 +219,235 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of lessons.
-#: inc/courses.php:537
+#: inc/courses.php:538
 #, php-format
 msgid "%d lesson"
 msgid_plural "%d lessons"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/courses.php:565
+#: inc/courses.php:569
 msgid "Free"
 msgstr ""
 
 #. translators: %s: rating out of five.
-#: inc/courses.php:626
+#: inc/courses.php:630
 #, php-format
 msgid "Rated %s out of 5"
 msgstr ""
 
 #. translators: %s: number of reviews.
-#: inc/courses.php:635
+#: inc/courses.php:639
 #, php-format
 msgid "(%s review)"
 msgid_plural "(%s reviews)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/courses.php:649
+#: inc/courses.php:653
 msgid "(no title)"
 msgstr ""
 
-#: inc/courses.php:693
+#: inc/courses.php:697
 msgid "View course"
 msgstr ""
 
-#: inc/courses.php:735
+#: inc/courses.php:739
 msgid "No courses yet"
 msgstr ""
 
-#: inc/courses.php:738
+#: inc/courses.php:742
 msgid "Add your first course and it will appear here."
 msgstr ""
 
-#: inc/courses.php:739
+#: inc/courses.php:743
 msgid "Add a course"
 msgstr ""
 
-#: inc/courses.php:741
+#: inc/courses.php:745
 msgid "Install Academia Library to add courses with levels, durations and prices — or publish posts in a category called “courses”."
 msgstr ""
 
-#: inc/courses.php:743
+#: inc/courses.php:747
 msgid "Courses will be listed here soon."
 msgstr ""
 
-#: inc/courses.php:831
+#: inc/courses.php:835
 #: patterns/sidebar.php:20
 msgid "Search"
 msgstr ""
 
-#: inc/courses.php:832
+#: inc/courses.php:836
 msgid "Course or subject"
 msgstr ""
 
-#: inc/courses.php:837
+#: inc/courses.php:841
 msgid "Subject"
 msgstr ""
 
-#: inc/courses.php:839
+#: inc/courses.php:843
 msgid "All subjects"
 msgstr ""
 
-#: inc/courses.php:851
+#: inc/courses.php:855
 msgid "Level"
 msgstr ""
 
-#: inc/courses.php:853
+#: inc/courses.php:857
 msgid "Any level"
 msgstr ""
 
-#: inc/courses.php:863
+#: inc/courses.php:867
 msgid "Newest first"
 msgstr ""
 
-#: inc/courses.php:864
+#: inc/courses.php:868
 msgid "A to Z"
 msgstr ""
 
-#: inc/courses.php:865
+#: inc/courses.php:869
 msgid "Price"
 msgstr ""
 
-#: inc/courses.php:866
+#: inc/courses.php:870
 msgid "Best rated"
 msgstr ""
 
-#: inc/courses.php:869
+#: inc/courses.php:873
 msgid "Sort by"
 msgstr ""
 
-#: inc/courses.php:880
+#: inc/courses.php:884
 msgid "Apply filters"
 msgstr ""
 
 #. translators: %s: number of courses.
-#: inc/courses.php:888
+#: inc/courses.php:892
 #, php-format
 msgid "%s course"
 msgid_plural "%s courses"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/courses.php:941
+#: inc/courses.php:945
 msgid "Course pages"
 msgstr ""
 
-#: inc/courses.php:964
+#: inc/courses.php:968
 msgid "Nothing matched those filters"
 msgstr ""
 
-#: inc/courses.php:965
+#: inc/courses.php:969
 msgid "Try a broader subject, or clear the search box."
 msgstr ""
 
-#: inc/courses.php:966
+#: inc/courses.php:970
 msgid "Clear all filters"
+msgstr ""
+
+#: inc/education.php:47
+msgid "Class or programme options"
+msgstr ""
+
+#: inc/education.php:48
+msgid "Learning experience"
+msgstr ""
+
+#: inc/education.php:61
+msgid "Check the public email and enter a full web address for the action."
+msgstr ""
+
+#: inc/education.php:64
+msgid "Choose an image from your Media Library."
+msgstr ""
+
+#: inc/education.php:103
+#: inc/starter-sites.php:61
+#: inc/starter-sites.php:95
+#: inc/starter-sites.php:163
+#: inc/starter-sites.php:193
+#: patterns/footer-academy.php:96
+#: patterns/footer-bootcamp.php:102
+#: patterns/footer-school.php:102
+#: patterns/footer-university.php:105
+#: patterns/footer.php:96
+msgid "Contact"
+msgstr ""
+
+#: inc/education.php:155
+#: inc/education.php:158
+#: patterns/academy-contact.php:90
+#: patterns/bootcamp-contact.php:90
+#: patterns/language-contact.php:90
+#: patterns/school-contact.php:90
+#: patterns/studio-contact.php:90
+#: patterns/university-contact.php:90
+msgid "Email the team to arrange the next step."
+msgstr ""
+
+#: inc/education.php:155
+msgid "Contact the team for current availability."
+msgstr ""
+
+#: inc/education.php:158
+msgid "Use the link below to take the next step."
+msgstr ""
+
+#: inc/education.php:163
+#: patterns/academy-contact.php:32
+#: patterns/academy-contact.php:94
+#: patterns/bootcamp-contact.php:32
+#: patterns/bootcamp-contact.php:94
+#: patterns/language-contact.php:32
+#: patterns/language-contact.php:94
+#: patterns/school-contact.php:32
+#: patterns/school-contact.php:94
+#: patterns/studio-contact.php:32
+#: patterns/studio-contact.php:94
+#: patterns/university-contact.php:32
+#: patterns/university-contact.php:94
+msgid "Send an email"
+msgstr ""
+
+#: inc/education.php:172
+msgid "Explore"
+msgstr ""
+
+#: inc/education.php:177
+msgid "News"
+msgstr ""
+
+#: inc/education.php:194
+msgid "Could not save your navigation."
+msgstr ""
+
+#: inc/education.php:197
+msgid "Could not select the new menu."
+msgstr ""
+
+#: inc/education.php:219
+msgid "Header"
+msgstr ""
+
+#: inc/education.php:223
+msgid "Footer"
+msgstr ""
+
+#: inc/education.php:252
+msgid "Use your existing course provider or build without examples."
+msgstr ""
+
+#: inc/education.php:277
+#: inc/starter-sites.php:45
+msgid "Courses"
+msgstr ""
+
+#: inc/education.php:280
+msgid "Could not create the course category."
+msgstr ""
+
+#: inc/education.php:295
+msgid "Could not save an example course."
 msgstr ""
 
 #: inc/forms.php:266
@@ -370,7 +475,7 @@ msgid "Home"
 msgstr ""
 
 #: inc/front-page-setup.php:145
-#: inc/starter-sites.php:518
+#: inc/starter-sites.php:394
 msgctxt "Title of the posts page created on activation"
 msgid "Blog"
 msgstr ""
@@ -389,7 +494,8 @@ msgid "A \"Home\" page with the Academia landing page and a \"Blog\" page were c
 msgstr ""
 
 #: inc/front-page-setup.php:298
-msgid "View front page"
+#: inc/front-page-setup.php:334
+msgid "Choose a starter site"
 msgstr ""
 
 #: inc/front-page-setup.php:300
@@ -424,10 +530,6 @@ msgstr ""
 
 #: inc/front-page-setup.php:332
 msgid "Not now"
-msgstr ""
-
-#: inc/front-page-setup.php:334
-msgid "Choose a starter site"
 msgstr ""
 
 #: inc/plugin-notice.php:80
@@ -468,24 +570,323 @@ msgstr ""
 msgid "Switch to %s appearance"
 msgstr ""
 
+#: inc/setup-wizard.php:22
+msgid "You cannot publish a starter on this site."
+msgstr ""
+
+#: inc/setup-wizard.php:29
+msgid "Unknown starter."
+msgstr ""
+
+#: inc/setup-wizard.php:52
+msgid "Add a public email or booking link before publishing."
+msgstr ""
+
+#: inc/setup-wizard.php:56
+msgid "Return to Starter Sites to review your selection."
+msgstr ""
+
+#: inc/setup-wizard.php:79
+msgid "Include demo content"
+msgstr ""
+
+#: inc/setup-wizard.php:80
+msgid "Publish up to three examples as regular posts in Courses. Use on a test site. Undo keeps the category."
+msgstr ""
+
+#: inc/setup-wizard.php:80
+msgid "Publish up to three example courses in Academia Library. Use on a test site."
+msgstr ""
+
+#: inc/setup-wizard.php:84
+msgid "Publishes new pages and changes your homepage, styles, menu, header and footer. Existing pages stay in Pages."
+msgstr ""
+
+#: inc/setup-wizard.php:85
+msgid "Publish starter site"
+msgstr ""
+
+#: inc/setup-wizard.php:97
+msgid "Finish your website"
+msgstr ""
+
+#: inc/setup-wizard.php:98
+msgid "Replace example names, dates, fees and images. Check your public contact details and try the main button on your phone before sharing."
+msgstr ""
+
+#: inc/setup-wizard.php:99
+msgid "View site"
+msgstr ""
+
+#: inc/setup-wizard.php:100
+msgid "Edit design"
+msgstr ""
+
+#: inc/setup-wizard.php:101
+msgid "Review courses"
+msgstr ""
+
+#: inc/setup-wizard.php:102
+msgid "Edit your pages"
+msgstr ""
+
+#: inc/setup-wizard.php:106
+#: inc/setup-wizard.php:201
+msgid "Homepage"
+msgstr ""
+
+#: inc/setup-wizard.php:110
+msgid "Review site icon"
+msgstr ""
+
+#: inc/setup-wizard.php:110
+msgid "Add a site icon"
+msgstr ""
+
+#: inc/setup-wizard.php:111
+msgid "Review search visibility"
+msgstr ""
+
+#: inc/setup-wizard.php:111
+msgid "Search engines are discouraged"
+msgstr ""
+
+#: inc/setup-wizard.php:119
+msgid "An administrator can set up these sites."
+msgstr ""
+
+#: inc/setup-wizard.php:128
+msgid "Academia starter sites"
+msgstr ""
+
+#: inc/setup-wizard.php:133
+msgid "Setup undone."
+msgstr ""
+
+#: inc/setup-wizard.php:133
+msgid "Undo was unavailable. Check your latest changes."
+msgstr ""
+
+#: inc/setup-wizard.php:137
+msgid "Choose a design. Start with a private preview or publish the full site using your current name. No plugin required."
+msgstr ""
+
+#: inc/setup-wizard.php:138
+msgid "Find a starter"
+msgstr ""
+
+#: inc/setup-wizard.php:139
+msgid "Try music, coding or nursery"
+msgstr ""
+
+#: inc/setup-wizard.php:140
+msgid "No matching starters. Try a different subject."
+msgstr ""
+
+#: inc/setup-wizard.php:148
+msgid "Preview and personalise"
+msgstr ""
+
+#: inc/setup-wizard.php:149
+msgid "Quick setup"
+msgstr ""
+
+#: inc/setup-wizard.php:152
+#: inc/setup-wizard.php:173
+msgid "Public contact email"
+msgstr ""
+
+#: inc/setup-wizard.php:165
+msgid "All starter sites"
+msgstr ""
+
+#: inc/setup-wizard.php:171
+msgid "Make it yours"
+msgstr ""
+
+#: inc/setup-wizard.php:172
+msgid "Site name"
+msgstr ""
+
+#: inc/setup-wizard.php:174
+msgid "Add an email address or a booking link before publishing."
+msgstr ""
+
+#: inc/setup-wizard.php:175
+msgid "Main button"
+msgstr ""
+
+#: inc/setup-wizard.php:176
+msgid "Booking or application URL (optional)"
+msgstr ""
+
+#: inc/setup-wizard.php:177
+msgid "Logo, colours and fonts"
+msgstr ""
+
+#: inc/setup-wizard.php:179
+msgid "Choose logo"
+msgstr ""
+
+#: inc/setup-wizard.php:180
+msgid "Reset logo"
+msgstr ""
+
+#: inc/setup-wizard.php:181
+msgid "Colours"
+msgstr ""
+
+#: inc/setup-wizard.php:181
+msgid "Fonts"
+msgstr ""
+
+#: inc/setup-wizard.php:190
+msgid "Pages and homepage sections"
+msgstr ""
+
+#: inc/setup-wizard.php:191
+msgid "One-page website"
+msgstr ""
+
+#: inc/setup-wizard.php:200
+msgid "Preview page"
+msgstr ""
+
+#: inc/setup-wizard.php:206
+msgid "Refresh preview"
+msgstr ""
+
+#: inc/setup-wizard.php:207
+msgid "Mobile"
+msgstr ""
+
+#: inc/setup-wizard.php:209
+msgid "Private website preview"
+msgstr ""
+
+#: inc/starter-history.php:19
+msgid "Another starter is being built. Wait for it to finish before trying again."
+msgstr ""
+
+#: inc/starter-history.php:65
+msgid "The setup recovery copy could not be saved."
+msgstr ""
+
+#: inc/starter-history.php:117
+msgid "There is no starter setup to undo."
+msgstr ""
+
+#: inc/starter-history.php:121
+#: inc/starter-history.php:136
+msgid "Pages or design settings have changed since setup. Undo is unavailable to protect your edits. Use page and style revisions to restore individual changes."
+msgstr ""
+
+#: inc/starter-history.php:157
+msgid "This setup is no longer the latest one. Refresh the starter screen."
+msgstr ""
+
+#: inc/starter-history.php:167
+#: inc/starter-history.php:175
+#: inc/starter-import.php:195
+msgid "Some setup changes could not be restored."
+msgstr ""
+
+#: inc/starter-history.php:190
+msgid "You are not allowed to change the site design."
+msgstr ""
+
+#: inc/starter-history.php:209
+msgid "Undo the last page addition"
+msgstr ""
+
+#: inc/starter-history.php:209
+msgid "Undo the last setup"
+msgstr ""
+
+#: inc/starter-history.php:213
+msgid "Restore the one-page page list and previous menu. Newly added pages move to the Trash or become drafts. Later page or menu edits prevent Undo."
+msgstr ""
+
+#: inc/starter-history.php:213
+msgid "Restore the previous design, menu, branding and front-page settings. New pages, example courses move to the Trash or become drafts if Trash is disabled. Categories stay available. Editing imported content or the design disables Undo."
+msgstr ""
+
+#: inc/starter-history.php:218
+msgid "Undo page addition"
+msgstr ""
+
+#: inc/starter-history.php:218
+msgid "Undo this setup"
+msgstr ""
+
+#: inc/starter-import.php:22
+msgid "A required starter section is missing or contains a circular reference."
+msgstr ""
+
+#: inc/starter-import.php:26
+msgid "A required starter section is empty."
+msgstr ""
+
+#: inc/starter-import.php:49
+msgid "The starter page template is unavailable."
+msgstr ""
+
+#: inc/starter-import.php:56
+msgid "A starter page has no sections."
+msgstr ""
+
+#: inc/starter-import.php:66
+msgid "A starter page could not be prepared."
+msgstr ""
+
+#: inc/starter-import.php:77
+msgid "The starter style could not be loaded."
+msgstr ""
+
+#: inc/starter-import.php:97
+#: inc/starter-import.php:128
+msgid "This setup was undone. Choose a starter again to create a new site."
+msgstr ""
+
+#: inc/starter-import.php:132
+msgid "That starter site does not exist."
+msgstr ""
+
+#: inc/starter-import.php:180
+msgid "Setup stopped before it finished. Please try again."
+msgstr ""
+
+#: inc/starter-import.php:231
+msgid "A starter page could not be saved."
+msgstr ""
+
+#: inc/starter-import.php:242
+msgid "The starter links could not be saved."
+msgstr ""
+
+#: inc/starter-import.php:249
+msgid "The blog page could not be saved."
+msgstr ""
+
+#: inc/starter-import.php:274
+msgid "The starter settings could not be saved."
+msgstr ""
+
+#: inc/starter-preview.php:98
+msgid "Private preview. Use the page selector to explore the site. Forms and external links are disabled."
+msgstr ""
+
 #: inc/starter-sites.php:33
 msgid "Online academy"
 msgstr ""
 
 #: inc/starter-sites.php:34
-msgid "The default: a course catalogue with levels and prices, the tutors who teach it, student results and enrolment."
+msgid "Study in short sessions with project-based courses, instructor feedback and flexible fees."
 msgstr ""
 
 #: inc/starter-sites.php:35
-#: inc/starter-sites.php:819
-#: patterns/header.php:38
 msgctxt "Header call-to-action button"
-msgid "Enrol now"
-msgstr ""
-
-#: inc/starter-sites.php:45
-#: inc/starter-sites.php:181
-msgid "Courses"
+msgid "Ask about a course"
 msgstr ""
 
 #: inc/starter-sites.php:49
@@ -500,29 +901,17 @@ msgstr ""
 msgid "About"
 msgstr ""
 
-#: inc/starter-sites.php:61
-#: inc/starter-sites.php:95
-#: inc/starter-sites.php:163
-#: inc/starter-sites.php:193
-#: patterns/footer-academy.php:96
-#: patterns/footer-bootcamp.php:102
-#: patterns/footer-school.php:102
-#: patterns/footer-university.php:105
-#: patterns/footer.php:96
-msgid "Contact"
-msgstr ""
-
 #: inc/starter-sites.php:67
 msgid "University & college"
 msgstr ""
 
 #: inc/starter-sites.php:68
-msgid "A degree-awarding institution: faculties and programmes, admissions with its deadlines, research and campus life."
+msgid "Explore faculties, admissions, research and a self-guided campus walk."
 msgstr ""
 
 #: inc/starter-sites.php:69
 msgctxt "Header call-to-action button"
-msgid "Apply now"
+msgid "Plan a visit"
 msgstr ""
 
 #: inc/starter-sites.php:79
@@ -551,7 +940,7 @@ msgid "School & kindergarten"
 msgstr ""
 
 #: inc/starter-sites.php:102
-msgid "A primary school: the classes by age group, the teaching team, the term calendar and how to arrange a visit."
+msgid "Help families choose a class, meet the teachers and arrange a school tour."
 msgstr ""
 
 #: inc/starter-sites.php:103
@@ -582,7 +971,7 @@ msgid "Coding bootcamp"
 msgstr ""
 
 #: inc/starter-sites.php:136
-msgid "An intensive technical course: the syllabus week by week, the cohort dates, hiring outcomes and financing."
+msgid "Compare cohort schedules, build a working app and review financing options."
 msgstr ""
 
 #: inc/starter-sites.php:137
@@ -617,12 +1006,17 @@ msgid "Language school"
 msgstr ""
 
 #: inc/starter-sites.php:170
-msgid "Language courses by level, from A1 to C2: class sizes, native-speaker tutors, exam preparation and term fees."
+msgid "Find a conversation class by level and see how a placement call works."
 msgstr ""
 
 #: inc/starter-sites.php:171
 msgctxt "Header call-to-action button"
-msgid "Take the test"
+msgid "Check my level"
+msgstr ""
+
+#: inc/starter-sites.php:181
+#: patterns/language-courses.php:40
+msgid "Levels"
 msgstr ""
 
 #: inc/starter-sites.php:185
@@ -638,7 +1032,7 @@ msgid "Arts & music studio"
 msgstr ""
 
 #: inc/starter-sites.php:200
-msgid "A creative academy: workshops and one-to-one tuition, the studio itself, student work and a booking form."
+msgid "Browse printmaking, drawing and music workshops and book time in the studio."
 msgstr ""
 
 #: inc/starter-sites.php:201
@@ -647,6 +1041,7 @@ msgid "Book a lesson"
 msgstr ""
 
 #: inc/starter-sites.php:211
+#: patterns/studio-workshops.php:40
 msgid "Workshops"
 msgstr ""
 
@@ -658,102 +1053,19 @@ msgstr ""
 msgid "Book"
 msgstr ""
 
-#: inc/starter-sites.php:250
-msgid "That starter site does not exist."
+#: inc/starter-sites.php:445
+#: inc/starter-sites.php:456
+#: inc/starter-sites.php:485
+msgid "The starter styles could not be saved."
 msgstr ""
 
-#: inc/starter-sites.php:257
-msgid "The starter site’s home page pattern could not be loaded."
+#: inc/starter-sites.php:619
+msgid "A template part could not be saved."
 msgstr ""
 
-#: inc/starter-sites.php:669
-#: patterns/footer-bootcamp.php:99
-msgid "Blog"
-msgstr ""
-
-#: inc/starter-sites.php:697
-msgid "Navigation"
-msgstr ""
-
-#: inc/starter-sites.php:801
-msgid "Footer"
-msgstr ""
-
-#: inc/starter-sites.php:846
-msgid "Header"
-msgstr ""
-
-#: inc/starter-sites.php:873
-#: inc/starter-sites.php:874
+#: inc/starter-sites.php:641
+#: inc/starter-sites.php:642
 msgid "Starter Sites"
-msgstr ""
-
-#: inc/starter-sites.php:889
-msgid "You are not allowed to change the site design."
-msgstr ""
-
-#: inc/starter-sites.php:920
-msgid "Set up your site"
-msgstr ""
-
-#: inc/starter-sites.php:953
-msgid "Academia starter sites"
-msgstr ""
-
-#: inc/starter-sites.php:955
-msgid "Each starter builds a complete site for one kind of business: a colour palette, a typeface, a home page and its supporting pages, and a matching menu. Setting one up takes three short steps — the starter, your name and look, then anything it needs installing. Your existing pages are never deleted."
-msgstr ""
-
-#. translators: %s: link to the site front page.
-#: inc/starter-sites.php:963
-#, php-format
-msgid "Starter site applied. <a href=\"%s\">View your site</a>."
-msgstr ""
-
-#: inc/starter-sites.php:969
-msgid "That starter site could not be applied. Please try again."
-msgstr ""
-
-#. translators: %s: starter site name.
-#: inc/starter-sites.php:992
-#, php-format
-msgid "The home page the %s starter builds"
-msgstr ""
-
-#: inc/starter-sites.php:999
-msgid "Applied"
-msgstr ""
-
-#. translators: %d: number of pages the starter creates.
-#: inc/starter-sites.php:1011
-#, php-format
-msgid "Creates %d page"
-msgid_plural "Creates %d pages"
-msgstr[0] ""
-msgstr[1] ""
-
-#: inc/starter-sites.php:1018
-msgid "Set up again"
-msgstr ""
-
-#: inc/starter-sites.php:1018
-msgid "Set up this starter"
-msgstr ""
-
-#: inc/starter-sites.php:1025
-msgid "Apply without setup"
-msgstr ""
-
-#: inc/starter-sites.php:1045
-msgid "Choose a starter"
-msgstr ""
-
-#: inc/starter-sites.php:1046
-msgid "Name and look"
-msgstr ""
-
-#: inc/starter-sites.php:1047
-msgid "Finish"
 msgstr ""
 
 #. translators: 1: the update host, 2: the list of values sent, 3: filter name.
@@ -780,6 +1092,283 @@ msgstr ""
 
 #: patterns/about-split.php:21
 msgid "The main teaching building"
+msgstr ""
+
+#: patterns/academy-about.php
+msgctxt "Pattern title"
+msgid "Learning around working life"
+msgstr ""
+
+#: patterns/academy-about.php
+msgctxt "Pattern description"
+msgid "Learning around working life"
+msgstr ""
+
+#: patterns/academy-about.php:22
+#: patterns/academy-contact.php:22
+#: patterns/academy-courses.php:22
+#: patterns/academy-instructors.php:22
+#: patterns/academy-pricing.php:22
+#: patterns/demo-academy.php:93
+msgid "Online learning"
+msgstr ""
+
+#: patterns/academy-about.php:24
+msgid "Learning around working life"
+msgstr ""
+
+#: patterns/academy-about.php:26
+msgid "Our classroom opens whenever you have a spare half hour."
+msgstr ""
+
+#: patterns/academy-about.php:38
+#: patterns/school-about.php:38
+#: patterns/studio-about.php:38
+msgid "A closer look"
+msgstr ""
+
+#: patterns/academy-about.php:46
+msgid "Watch"
+msgstr ""
+
+#: patterns/academy-about.php:48
+msgid "Each topic starts with a short screen recording and transcript."
+msgstr ""
+
+#: patterns/academy-about.php:56
+msgid "Practise"
+msgstr ""
+
+#: patterns/academy-about.php:58
+msgid "Complete one task using the downloadable examples."
+msgstr ""
+
+#: patterns/academy-about.php:66
+msgid "Reflect"
+msgstr ""
+
+#: patterns/academy-about.php:68
+msgid "Compare your choices with a tutor’s annotated version."
+msgstr ""
+
+#: patterns/academy-about.php:82
+#: patterns/academy-contact.php:88
+#: patterns/academy-courses.php:84
+#: patterns/academy-instructors.php:82
+#: patterns/academy-pricing.php:82
+#: patterns/demo-academy.php:107
+msgid "Talk through your first course"
+msgstr ""
+
+#: patterns/academy-about.php:86
+#: patterns/academy-courses.php:88
+#: patterns/academy-instructors.php:86
+#: patterns/academy-pricing.php:86
+#: patterns/demo-academy.php:30
+#: patterns/demo-academy.php:113
+msgid "Ask about a course"
+msgstr ""
+
+#: patterns/academy-contact.php
+msgctxt "Pattern title"
+msgid "What would you like to learn?"
+msgstr ""
+
+#: patterns/academy-contact.php
+msgctxt "Pattern description"
+msgid "What would you like to learn?"
+msgstr ""
+
+#: patterns/academy-contact.php:24
+msgid "What would you like to learn?"
+msgstr ""
+
+#: patterns/academy-contact.php:26
+#: patterns/demo-academy.php:109
+msgid "Tell us about your goal, the time you have and a course that interests you."
+msgstr ""
+
+#: patterns/academy-contact.php:44
+#: patterns/bootcamp-contact.php:44
+#: patterns/language-contact.php:44
+#: patterns/school-contact.php:44
+#: patterns/studio-contact.php:44
+#: patterns/university-contact.php:44
+msgid "Before you get in touch"
+msgstr ""
+
+#: patterns/academy-contact.php:52
+msgid "Course advice"
+msgstr ""
+
+#: patterns/academy-contact.php:54
+msgid "Ask us to compare two learning paths."
+msgstr ""
+
+#: patterns/academy-contact.php:62
+msgid "Tutor availability"
+msgstr ""
+
+#: patterns/academy-contact.php:64
+msgid "Include your time zone and two possible days."
+msgstr ""
+
+#: patterns/academy-contact.php:72
+msgid "Access needs"
+msgstr ""
+
+#: patterns/academy-contact.php:74
+msgid "Request a sample transcript or a different lesson format."
+msgstr ""
+
+#: patterns/academy-courses.php
+msgctxt "Pattern title"
+msgid "Build a portfolio, one course at a time"
+msgstr ""
+
+#: patterns/academy-courses.php
+msgctxt "Pattern description"
+msgid "Build a portfolio, one course at a time"
+msgstr ""
+
+#: patterns/academy-courses.php:24
+msgid "Build a portfolio, one course at a time"
+msgstr ""
+
+#: patterns/academy-courses.php:26
+msgid "Each online course ends with a small project you can share."
+msgstr ""
+
+#: patterns/academy-courses.php:30
+#: patterns/demo-academy.php:39
+msgid "Student carrying books and a notebook"
+msgstr ""
+
+#: patterns/academy-courses.php:40
+msgid "Learning paths"
+msgstr ""
+
+#: patterns/academy-courses.php:48
+#: patterns/demo-academy.php:57
+msgid "Interface design"
+msgstr ""
+
+#: patterns/academy-courses.php:50
+#: patterns/demo-academy.php:59
+msgid "Sketch and test a checkout flow over six weeks."
+msgstr ""
+
+#: patterns/academy-courses.php:58
+#: patterns/demo-academy.php:67
+msgid "Data for decisions"
+msgstr ""
+
+#: patterns/academy-courses.php:60
+#: patterns/demo-academy.php:69
+msgid "Build a spreadsheet dashboard in four guided projects."
+msgstr ""
+
+#: patterns/academy-courses.php:68
+#: patterns/demo-academy.php:77
+msgid "Writing for the web"
+msgstr ""
+
+#: patterns/academy-courses.php:70
+#: patterns/demo-academy.php:79
+msgid "Edit and publish a short feature with a tutor."
+msgstr ""
+
+#: patterns/academy-instructors.php
+msgctxt "Pattern title"
+msgid "The people behind your feedback"
+msgstr ""
+
+#: patterns/academy-instructors.php
+msgctxt "Pattern description"
+msgid "The people behind your feedback"
+msgstr ""
+
+#: patterns/academy-instructors.php:24
+msgid "The people behind your feedback"
+msgstr ""
+
+#: patterns/academy-instructors.php:26
+msgid "Pick a tutor by the kind of work you want to make."
+msgstr ""
+
+#: patterns/academy-instructors.php:38
+msgid "Office hours"
+msgstr ""
+
+#: patterns/academy-instructors.php:46
+msgid "Mira Chen"
+msgstr ""
+
+#: patterns/academy-instructors.php:48
+msgid "Product designer. Bring a wireframe to Monday office hours."
+msgstr ""
+
+#: patterns/academy-instructors.php:56
+msgid "Alex Imani"
+msgstr ""
+
+#: patterns/academy-instructors.php:58
+msgid "Data analyst. Join the Thursday spreadsheet clinic."
+msgstr ""
+
+#: patterns/academy-instructors.php:66
+msgid "Sam Rivera"
+msgstr ""
+
+#: patterns/academy-instructors.php:68
+msgid "Editor. Share a paragraph at the Friday writing desk."
+msgstr ""
+
+#: patterns/academy-pricing.php
+msgctxt "Pattern title"
+msgid "Pay for the time you need"
+msgstr ""
+
+#: patterns/academy-pricing.php
+msgctxt "Pattern description"
+msgid "Pay for the time you need"
+msgstr ""
+
+#: patterns/academy-pricing.php:24
+msgid "Pay for the time you need"
+msgstr ""
+
+#: patterns/academy-pricing.php:26
+msgid "Start with a single course or add a regular feedback session."
+msgstr ""
+
+#: patterns/academy-pricing.php:38
+#: patterns/bootcamp-pricing.php:38
+msgid "Compare options"
+msgstr ""
+
+#: patterns/academy-pricing.php:46
+msgid "Self-paced · £45"
+msgstr ""
+
+#: patterns/academy-pricing.php:48
+msgid "Short videos, exercises and a downloadable project brief."
+msgstr ""
+
+#: patterns/academy-pricing.php:56
+msgid "Guided · £95"
+msgstr ""
+
+#: patterns/academy-pricing.php:58
+msgid "One project review and a month of group office hours."
+msgstr ""
+
+#: patterns/academy-pricing.php:66
+msgid "Mentored · £180"
+msgstr ""
+
+#: patterns/academy-pricing.php:68
+msgid "Four private calls and a final portfolio review."
 msgstr ""
 
 #: patterns/accreditation.php
@@ -832,6 +1421,297 @@ msgstr ""
 #: patterns/blog-latest.php
 msgctxt "Pattern description"
 msgid "The three most recent posts in a wide grid."
+msgstr ""
+
+#: patterns/bootcamp-contact.php
+msgctxt "Pattern title"
+msgid "Choose your cohort"
+msgstr ""
+
+#: patterns/bootcamp-contact.php
+msgctxt "Pattern description"
+msgid "Choose your cohort"
+msgstr ""
+
+#: patterns/bootcamp-contact.php:22
+#: patterns/bootcamp-mentors.php:22
+#: patterns/bootcamp-outcomes.php:22
+#: patterns/bootcamp-pricing.php:22
+#: patterns/bootcamp-syllabus.php:22
+#: patterns/demo-bootcamp.php:109
+msgid "Full-stack development"
+msgstr ""
+
+#: patterns/bootcamp-contact.php:24
+msgid "Choose your cohort"
+msgstr ""
+
+#: patterns/bootcamp-contact.php:26
+#: patterns/demo-bootcamp.php:125
+msgid "Send your preferred start and a link to a project if you have one."
+msgstr ""
+
+#: patterns/bootcamp-contact.php:52
+msgid "January · Remote"
+msgstr ""
+
+#: patterns/bootcamp-contact.php:54
+msgid "Weekday sessions from 09:00 to 15:00 UK time."
+msgstr ""
+
+#: patterns/bootcamp-contact.php:62
+msgid "April · On campus"
+msgstr ""
+
+#: patterns/bootcamp-contact.php:64
+msgid "Pair at a shared desk from Monday to Friday."
+msgstr ""
+
+#: patterns/bootcamp-contact.php:72
+msgid "September · Hybrid"
+msgstr ""
+
+#: patterns/bootcamp-contact.php:74
+msgid "Join two on-site labs each week and study remotely between them."
+msgstr ""
+
+#: patterns/bootcamp-contact.php:88
+#: patterns/bootcamp-mentors.php:82
+#: patterns/bootcamp-outcomes.php:82
+#: patterns/bootcamp-pricing.php:82
+#: patterns/bootcamp-syllabus.php:100
+#: patterns/demo-bootcamp.php:123
+msgid "Find a cohort that fits"
+msgstr ""
+
+#: patterns/bootcamp-mentors.php
+msgctxt "Pattern title"
+msgid "Get unstuck with a mentor"
+msgstr ""
+
+#: patterns/bootcamp-mentors.php
+msgctxt "Pattern description"
+msgid "Get unstuck with a mentor"
+msgstr ""
+
+#: patterns/bootcamp-mentors.php:24
+msgid "Get unstuck with a mentor"
+msgstr ""
+
+#: patterns/bootcamp-mentors.php:26
+msgid "Choose a clinic to match the problem you are solving."
+msgstr ""
+
+#: patterns/bootcamp-mentors.php:38
+msgid "Weekly clinics"
+msgstr ""
+
+#: patterns/bootcamp-mentors.php:46
+msgid "Monday · UI lab"
+msgstr ""
+
+#: patterns/bootcamp-mentors.php:48
+msgid "Leah reviews interaction states and keyboard access."
+msgstr ""
+
+#: patterns/bootcamp-mentors.php:56
+msgid "Wednesday · Data lab"
+msgstr ""
+
+#: patterns/bootcamp-mentors.php:58
+msgid "Dev helps you trace requests through the app."
+msgstr ""
+
+#: patterns/bootcamp-mentors.php:66
+msgid "Friday · Careers"
+msgstr ""
+
+#: patterns/bootcamp-mentors.php:68
+msgid "Jo runs a practice interview using your own repository."
+msgstr ""
+
+#: patterns/bootcamp-mentors.php:86
+#: patterns/bootcamp-outcomes.php:86
+#: patterns/bootcamp-pricing.php:86
+#: patterns/bootcamp-syllabus.php:104
+#: patterns/demo-bootcamp.php:30
+#: patterns/demo-bootcamp.php:129
+msgid "Join a cohort"
+msgstr ""
+
+#: patterns/bootcamp-outcomes.php
+msgctxt "Pattern title"
+msgid "Show the work behind the code"
+msgstr ""
+
+#: patterns/bootcamp-outcomes.php
+msgctxt "Pattern description"
+msgid "Show the work behind the code"
+msgstr ""
+
+#: patterns/bootcamp-outcomes.php:24
+msgid "Show the work behind the code"
+msgstr ""
+
+#: patterns/bootcamp-outcomes.php:26
+msgid "Leave with three pieces of evidence for your next interview."
+msgstr ""
+
+#: patterns/bootcamp-outcomes.php:38
+msgid "Your portfolio"
+msgstr ""
+
+#: patterns/bootcamp-outcomes.php:46
+msgid "A live product"
+msgstr ""
+
+#: patterns/bootcamp-outcomes.php:48
+msgid "Present the problem you solved and the tradeoffs you made."
+msgstr ""
+
+#: patterns/bootcamp-outcomes.php:56
+msgid "A public repository"
+msgstr ""
+
+#: patterns/bootcamp-outcomes.php:58
+msgid "Document setup, tests and the decisions behind a feature."
+msgstr ""
+
+#: patterns/bootcamp-outcomes.php:66
+msgid "A technical walkthrough"
+msgstr ""
+
+#: patterns/bootcamp-outcomes.php:68
+msgid "Record a five-minute demo and practise follow-up questions."
+msgstr ""
+
+#: patterns/bootcamp-pricing.php
+msgctxt "Pattern title"
+msgid "Fund your training"
+msgstr ""
+
+#: patterns/bootcamp-pricing.php
+msgctxt "Pattern description"
+msgid "Fund your training"
+msgstr ""
+
+#: patterns/bootcamp-pricing.php:24
+msgid "Fund your training"
+msgstr ""
+
+#: patterns/bootcamp-pricing.php:26
+msgid "Compare ways to pay for the same twelve-week programme."
+msgstr ""
+
+#: patterns/bootcamp-pricing.php:46
+msgid "Up front · £2,400"
+msgstr ""
+
+#: patterns/bootcamp-pricing.php:48
+msgid "One payment before the cohort starts."
+msgstr ""
+
+#: patterns/bootcamp-pricing.php:56
+msgid "Monthly · 3 × £800"
+msgstr ""
+
+#: patterns/bootcamp-pricing.php:58
+msgid "Split the fee across three scheduled payments."
+msgstr ""
+
+#: patterns/bootcamp-pricing.php:66
+msgid "Employer funded"
+msgstr ""
+
+#: patterns/bootcamp-pricing.php:68
+msgid "Request a course outline and an invoice for your team."
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php
+msgctxt "Pattern title"
+msgid "The twelve-week build"
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php
+msgctxt "Pattern description"
+msgid "The twelve-week build"
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:24
+msgid "The twelve-week build"
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:26
+msgid "Follow one project from an empty repository to a public demo."
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:32
+#: patterns/demo-bootcamp.php:41
+msgid "terminal  /  app"
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:34
+#: patterns/demo-bootcamp.php:43
+msgid "$ npm run test"
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:36
+#: patterns/demo-bootcamp.php:45
+msgid "✓  keyboard navigation"
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:38
+#: patterns/demo-bootcamp.php:47
+msgid "✓  course search"
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:40
+#: patterns/demo-bootcamp.php:49
+msgid "✓  mobile checkout"
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:42
+#: patterns/demo-bootcamp.php:51
+msgid "3 tests passed"
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:44
+#: patterns/demo-bootcamp.php:53
+msgid "$ git push origin main"
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:56
+msgid "Sprints"
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:64
+#: patterns/demo-bootcamp.php:73
+msgid "Weeks 01–04 · Front end"
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:66
+#: patterns/demo-bootcamp.php:75
+msgid "Build an accessible interface with HTML, CSS and JavaScript."
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:74
+#: patterns/demo-bootcamp.php:83
+msgid "Weeks 05–08 · Back end"
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:76
+#: patterns/demo-bootcamp.php:85
+msgid "Connect a database, design an API and test the integration."
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:84
+#: patterns/demo-bootcamp.php:93
+msgid "Weeks 09–12 · Launch"
+msgstr ""
+
+#: patterns/bootcamp-syllabus.php:86
+#: patterns/demo-bootcamp.php:95
+msgid "Work in a team to ship a product and present it on demo day."
 msgstr ""
 
 #: patterns/contact-split.php
@@ -1003,6 +1883,7 @@ msgid "A closing enrolment prompt on the palette gradient."
 msgstr ""
 
 #: patterns/cta-enrol.php:27
+#: patterns/demo-academy.php:33
 #: patterns/hero-academy.php:32
 msgid "Browse courses"
 msgstr ""
@@ -1031,62 +1912,548 @@ msgstr ""
 
 #: patterns/demo-academy.php
 msgctxt "Pattern title"
-msgid "Demo: online academy"
+msgid "Demo · academy"
 msgstr ""
 
 #: patterns/demo-academy.php
 msgctxt "Pattern description"
-msgid "Demo: online academy — the home page a starter site builds."
+msgid "Demo · academy"
+msgstr ""
+
+#: patterns/demo-academy.php:22
+msgid "Online learning  /  Short courses"
+msgstr ""
+
+#: patterns/demo-academy.php:24
+msgid "Make time to learn something useful."
+msgstr ""
+
+#: patterns/demo-academy.php:26
+#: patterns/end-academy.php:22
+msgid "Choose a project, work through short lessons and get personal feedback from a tutor."
+msgstr ""
+
+#: patterns/demo-academy.php:49
+msgid "Choose a learning path"
+msgstr ""
+
+#: patterns/demo-academy.php:95
+msgid "A lesson that fits into lunch"
+msgstr ""
+
+#: patterns/demo-academy.php:97
+msgid "Watch a ten-minute demonstration. Try it on your own project, then upload one piece of work for a tutor to review."
 msgstr ""
 
 #: patterns/demo-bootcamp.php
 msgctxt "Pattern title"
-msgid "Demo: bootcamp"
+msgid "Demo · bootcamp"
 msgstr ""
 
 #: patterns/demo-bootcamp.php
 msgctxt "Pattern description"
-msgid "Demo: bootcamp — the home page a starter site builds."
+msgid "Demo · bootcamp"
+msgstr ""
+
+#: patterns/demo-bootcamp.php:22
+msgid "Full-stack development  /  12 weeks"
+msgstr ""
+
+#: patterns/demo-bootcamp.php:24
+msgid "Ship your first web app."
+msgstr ""
+
+#: patterns/demo-bootcamp.php:26
+#: patterns/end-bootcamp.php:22
+msgid "Build in pairs, review real pull requests and present a working product in your final sprint."
+msgstr ""
+
+#: patterns/demo-bootcamp.php:33
+msgid "Explore the syllabus"
+msgstr ""
+
+#: patterns/demo-bootcamp.php:65
+msgid "Your build schedule"
+msgstr ""
+
+#: patterns/demo-bootcamp.php:111
+msgid "Bring a project to code review"
+msgstr ""
+
+#: patterns/demo-bootcamp.php:113
+msgid "Every Thursday a mentor reads your code with you. Take away a smaller change to try, a test to write and a plan for the next sprint."
 msgstr ""
 
 #: patterns/demo-language.php
 msgctxt "Pattern title"
-msgid "Demo: language school"
+msgid "Demo · language"
 msgstr ""
 
 #: patterns/demo-language.php
 msgctxt "Pattern description"
-msgid "Demo: language school — the home page a starter site builds."
+msgid "Demo · language"
+msgstr ""
+
+#: patterns/demo-language.php:20
+#: patterns/language-courses.php:20
+msgid "Two speech bubbles with a sound wave and a reply"
+msgstr ""
+
+#: patterns/demo-language.php:24
+msgid "Small-group English  /  A1–C2"
+msgstr ""
+
+#: patterns/demo-language.php:26
+msgid "Let’s talk."
+msgstr ""
+
+#: patterns/demo-language.php:28
+#: patterns/end-language.php:22
+msgid "Practise the conversations you need at work, at home and out in the city. Start with a friendly level check."
+msgstr ""
+
+#: patterns/demo-language.php:32
+#: patterns/demo-language.php:113
+#: patterns/language-courses.php:88
+#: patterns/language-fees.php:86
+#: patterns/language-tutors.php:86
+msgid "Check my level"
+msgstr ""
+
+#: patterns/demo-language.php:35
+msgid "Compare levels"
+msgstr ""
+
+#: patterns/demo-language.php:49
+msgid "Which group sounds like you?"
+msgstr ""
+
+#: patterns/demo-language.php:57
+#: patterns/language-courses.php:48
+msgid "A1–A2 · Getting started"
+msgstr ""
+
+#: patterns/demo-language.php:59
+#: patterns/language-courses.php:50
+msgid "Introduce yourself, order a meal and ask for directions."
+msgstr ""
+
+#: patterns/demo-language.php:67
+#: patterns/language-courses.php:58
+msgid "B1–B2 · Everyday fluency"
+msgstr ""
+
+#: patterns/demo-language.php:69
+#: patterns/language-courses.php:60
+msgid "Explain a problem at work and tell a story with confidence."
+msgstr ""
+
+#: patterns/demo-language.php:77
+#: patterns/language-courses.php:68
+msgid "C1–C2 · Advanced speaking"
+msgstr ""
+
+#: patterns/demo-language.php:79
+#: patterns/language-courses.php:70
+msgid "Lead a discussion and practise the language of negotiation."
+msgstr ""
+
+#: patterns/demo-language.php:93
+#: patterns/language-contact.php:22
+#: patterns/language-courses.php:24
+#: patterns/language-fees.php:22
+#: patterns/language-tutors.php:22
+msgid "Small-group English"
+msgstr ""
+
+#: patterns/demo-language.php:95
+msgid "A short conversation with a tutor"
+msgstr ""
+
+#: patterns/demo-language.php:97
+msgid "Tell a tutor about your week, read a short message and talk about your goals. We recommend a group and send a sample lesson."
+msgstr ""
+
+#: patterns/demo-language.php:107
+#: patterns/language-contact.php:88
+#: patterns/language-courses.php:84
+#: patterns/language-fees.php:82
+#: patterns/language-tutors.php:82
+msgid "Try a placement conversation"
+msgstr ""
+
+#: patterns/demo-language.php:109
+#: patterns/language-contact.php:26
+msgid "Ask for a free fifteen-minute conversation. Tell us when you are free and why you want to learn."
 msgstr ""
 
 #: patterns/demo-school.php
 msgctxt "Pattern title"
-msgid "Demo: school"
+msgid "Demo · school"
 msgstr ""
 
 #: patterns/demo-school.php
 msgctxt "Pattern description"
-msgid "Demo: school — the home page a starter site builds."
+msgid "Demo · school"
+msgstr ""
+
+#: patterns/demo-school.php:22
+msgid "Nursery and primary  /  Ages 3–11"
+msgstr ""
+
+#: patterns/demo-school.php:24
+msgid "Little steps, big discoveries."
+msgstr ""
+
+#: patterns/demo-school.php:26
+#: patterns/end-school.php:22
+msgid "From the first coat peg to the last school play, we help every child find their place."
+msgstr ""
+
+#: patterns/demo-school.php:30
+#: patterns/demo-school.php:113
+#: patterns/footer-school.php:96
+#: patterns/hero-school.php:32
+#: patterns/school-about.php:86
+#: patterns/school-admissions.php:86
+#: patterns/school-classes.php:88
+#: patterns/school-teachers.php:86
+msgid "Book a visit"
+msgstr ""
+
+#: patterns/demo-school.php:33
+msgid "Find your class"
+msgstr ""
+
+#: patterns/demo-school.php:39
+#: patterns/school-classes.php:30
+msgid "The schoolhouse among the garden trees"
+msgstr ""
+
+#: patterns/demo-school.php:49
+msgid "A day at our school"
+msgstr ""
+
+#: patterns/demo-school.php:57
+msgid "8.30 am · Welcome"
+msgstr ""
+
+#: patterns/demo-school.php:59
+msgid "A soft start with a story, a puzzle or a song."
+msgstr ""
+
+#: patterns/demo-school.php:67
+msgid "10.30 am · Explore"
+msgstr ""
+
+#: patterns/demo-school.php:69
+msgid "Take a measuring tape and a sketchbook into the garden."
+msgstr ""
+
+#: patterns/demo-school.php:77
+msgid "2 pm · Create"
+msgstr ""
+
+#: patterns/demo-school.php:79
+msgid "Make a puppet, play a tune or rehearse a class story."
+msgstr ""
+
+#: patterns/demo-school.php:93
+#: patterns/school-about.php:22
+#: patterns/school-admissions.php:22
+#: patterns/school-classes.php:22
+#: patterns/school-contact.php:22
+#: patterns/school-teachers.php:22
+msgid "Nursery and primary"
+msgstr ""
+
+#: patterns/demo-school.php:95
+msgid "Meet us at the garden gate"
+msgstr ""
+
+#: patterns/demo-school.php:97
+msgid "Families join us on Friday mornings for a walk through the classrooms and a story in the garden. Younger siblings are welcome."
+msgstr ""
+
+#: patterns/demo-school.php:107
+#: patterns/school-about.php:82
+#: patterns/school-admissions.php:82
+#: patterns/school-classes.php:84
+#: patterns/school-contact.php:88
+#: patterns/school-teachers.php:82
+msgid "See the school in person"
+msgstr ""
+
+#: patterns/demo-school.php:109
+#: patterns/school-contact.php:26
+msgid "Arrange a tour with the school office. Choose a week and tell us how many adults will visit."
 msgstr ""
 
 #: patterns/demo-studio.php
 msgctxt "Pattern title"
-msgid "Demo: arts studio"
+msgid "Demo · studio"
 msgstr ""
 
 #: patterns/demo-studio.php
 msgctxt "Pattern description"
-msgid "Demo: arts studio — the home page a starter site builds."
+msgid "Demo · studio"
+msgstr ""
+
+#: patterns/demo-studio.php:20
+#: patterns/studio-workshops.php:20
+msgid "Two-colour music note print with overlapping shapes"
+msgstr ""
+
+#: patterns/demo-studio.php:24
+msgid "Open studios  /  Art and music"
+msgstr ""
+
+#: patterns/demo-studio.php:26
+msgid "Make a little noise."
+msgstr ""
+
+#: patterns/demo-studio.php:28
+#: patterns/end-studio.php:22
+msgid "A neighbourhood workshop for curious hands and ears. Come for one evening or make it a weekly habit."
+msgstr ""
+
+#: patterns/demo-studio.php:32
+#: patterns/demo-studio.php:113
+#: patterns/hero-studio.php:32
+#: patterns/studio-about.php:86
+#: patterns/studio-teachers.php:86
+#: patterns/studio-workshops.php:88
+msgid "Book a lesson"
+msgstr ""
+
+#: patterns/demo-studio.php:35
+msgid "See workshops"
+msgstr ""
+
+#: patterns/demo-studio.php:49
+msgid "On the studio calendar"
+msgstr ""
+
+#: patterns/demo-studio.php:57
+#: patterns/studio-workshops.php:48
+msgid "Tue · Linocut evenings"
+msgstr ""
+
+#: patterns/demo-studio.php:59
+#: patterns/studio-workshops.php:50
+msgid "Carve a small block and print a two-colour edition. £32."
+msgstr ""
+
+#: patterns/demo-studio.php:67
+#: patterns/studio-workshops.php:58
+msgid "Thu · Songwriting circle"
+msgstr ""
+
+#: patterns/demo-studio.php:69
+#: patterns/studio-workshops.php:60
+msgid "Turn a voice memo into a verse and chorus. £18."
+msgstr ""
+
+#: patterns/demo-studio.php:77
+#: patterns/studio-workshops.php:68
+msgid "Sat · Life on paper"
+msgstr ""
+
+#: patterns/demo-studio.php:79
+#: patterns/studio-workshops.php:70
+msgid "Draw a still life in charcoal and soft pastels. £25."
+msgstr ""
+
+#: patterns/demo-studio.php:93
+#: patterns/studio-about.php:22
+#: patterns/studio-contact.php:22
+#: patterns/studio-teachers.php:22
+#: patterns/studio-workshops.php:24
+msgid "Open studios"
+msgstr ""
+
+#: patterns/demo-studio.php:95
+msgid "Open bench on Sundays"
+msgstr ""
+
+#: patterns/demo-studio.php:97
+msgid "Bring a print in progress or a half-written piece. Share tools, listen to other makers and take an idea home."
+msgstr ""
+
+#: patterns/demo-studio.php:107
+#: patterns/studio-about.php:82
+#: patterns/studio-contact.php:88
+#: patterns/studio-teachers.php:82
+#: patterns/studio-workshops.php:84
+msgid "Reserve a place at the table"
+msgstr ""
+
+#: patterns/demo-studio.php:109
+#: patterns/studio-contact.php:26
+msgid "Send the workshop name, preferred date and number of places. We confirm availability by email."
 msgstr ""
 
 #: patterns/demo-university.php
 msgctxt "Pattern title"
-msgid "Demo: university"
+msgid "Demo · university"
 msgstr ""
 
 #: patterns/demo-university.php
 msgctxt "Pattern description"
-msgid "Demo: university — the home page a starter site builds."
+msgid "Demo · university"
+msgstr ""
+
+#: patterns/demo-university.php:22
+#: patterns/demo-university.php:93
+#: patterns/university-admissions.php:22
+#: patterns/university-campus.php:22
+#: patterns/university-contact.php:22
+#: patterns/university-faculty.php:22
+#: patterns/university-programmes.php:22
+msgid "Undergraduate study"
+msgstr ""
+
+#: patterns/demo-university.php:24
+msgid "Ideas begin on campus."
+msgstr ""
+
+#: patterns/demo-university.php:26
+#: patterns/end-university.php:22
+msgid "Find a degree, meet your department and see where your first year could take you."
+msgstr ""
+
+#: patterns/demo-university.php:30
+#: patterns/demo-university.php:113
+#: patterns/university-admissions.php:86
+#: patterns/university-campus.php:86
+#: patterns/university-faculty.php:86
+#: patterns/university-programmes.php:88
+msgid "Plan a visit"
+msgstr ""
+
+#: patterns/demo-university.php:33
+msgid "Find a degree"
+msgstr ""
+
+#: patterns/demo-university.php:39
+#: patterns/university-programmes.php:30
+msgid "Illustration of the campus quadrangle and clock tower"
+msgstr ""
+
+#: patterns/demo-university.php:49
+msgid "Explore our faculties"
+msgstr ""
+
+#: patterns/demo-university.php:57
+#: patterns/university-programmes.php:48
+msgid "Arts and humanities"
+msgstr ""
+
+#: patterns/demo-university.php:59
+#: patterns/university-programmes.php:50
+msgid "Study history through local archives and oral histories."
+msgstr ""
+
+#: patterns/demo-university.php:67
+#: patterns/university-programmes.php:58
+msgid "Engineering"
+msgstr ""
+
+#: patterns/demo-university.php:69
+#: patterns/university-programmes.php:60
+msgid "Build a working prototype in the first-year design lab."
+msgstr ""
+
+#: patterns/demo-university.php:77
+#: patterns/university-programmes.php:68
+msgid "Life sciences"
+msgstr ""
+
+#: patterns/demo-university.php:79
+#: patterns/university-programmes.php:70
+msgid "Take a field notebook from the riverbank to the laboratory."
+msgstr ""
+
+#: patterns/demo-university.php:95
+msgid "An afternoon on campus"
+msgstr ""
+
+#: patterns/demo-university.php:97
+msgid "Start in the quadrangle, visit a teaching lab and finish at the riverside library. Student guides lead each Wednesday tour."
+msgstr ""
+
+#: patterns/demo-university.php:107
+#: patterns/university-admissions.php:82
+#: patterns/university-campus.php:82
+#: patterns/university-contact.php:88
+#: patterns/university-faculty.php:82
+#: patterns/university-programmes.php:84
+msgid "Come to an open day"
+msgstr ""
+
+#: patterns/demo-university.php:109
+#: patterns/university-contact.php:26
+msgid "Choose a visit format and tell the welcome office which course interests you."
+msgstr ""
+
+#: patterns/end-academy.php
+msgctxt "Pattern title"
+msgid "From the tutor desk"
+msgstr ""
+
+#: patterns/end-academy.php
+msgctxt "Pattern description"
+msgid "From the tutor desk"
+msgstr ""
+
+#: patterns/end-bootcamp.php
+msgctxt "Pattern title"
+msgid "Build log"
+msgstr ""
+
+#: patterns/end-bootcamp.php
+msgctxt "Pattern description"
+msgid "Build log"
+msgstr ""
+
+#: patterns/end-language.php
+msgctxt "Pattern title"
+msgid "Conversation club"
+msgstr ""
+
+#: patterns/end-language.php
+msgctxt "Pattern description"
+msgid "Conversation club"
+msgstr ""
+
+#: patterns/end-school.php
+msgctxt "Pattern title"
+msgid "Family notices"
+msgstr ""
+
+#: patterns/end-school.php
+msgctxt "Pattern description"
+msgid "Family notices"
+msgstr ""
+
+#: patterns/end-studio.php
+msgctxt "Pattern title"
+msgid "Studio notes"
+msgstr ""
+
+#: patterns/end-studio.php
+msgctxt "Pattern description"
+msgid "Studio notes"
+msgstr ""
+
+#: patterns/end-university.php
+msgctxt "Pattern title"
+msgid "Campus news"
+msgstr ""
+
+#: patterns/end-university.php
+msgctxt "Pattern description"
+msgid "Campus news"
 msgstr ""
 
 #: patterns/faq.php
@@ -1215,6 +2582,10 @@ msgstr ""
 msgid "Hiring partners"
 msgstr ""
 
+#: patterns/footer-bootcamp.php:99
+msgid "Blog"
+msgstr ""
+
 #: patterns/footer-school.php
 msgctxt "Pattern title"
 msgid "Footer: school"
@@ -1242,11 +2613,6 @@ msgstr ""
 
 #: patterns/footer-school.php:82
 msgid "Newsletter"
-msgstr ""
-
-#: patterns/footer-school.php:96
-#: patterns/hero-school.php:32
-msgid "Book a visit"
 msgstr ""
 
 #: patterns/footer-school.php:99
@@ -1283,6 +2649,7 @@ msgid "The university"
 msgstr ""
 
 #: patterns/footer-university.php:76
+#: patterns/university-programmes.php:40
 msgid "Faculties"
 msgstr ""
 
@@ -1311,6 +2678,11 @@ msgstr ""
 
 #: patterns/header.php:29
 msgid "Switch to dark appearance"
+msgstr ""
+
+#: patterns/header.php:38
+msgctxt "Header call-to-action button"
+msgid "Enrol now"
 msgstr ""
 
 #: patterns/hero-academy.php
@@ -1469,10 +2841,6 @@ msgstr ""
 
 #: patterns/hero-studio.php:21
 msgid "Studio open Tuesday to Sunday"
-msgstr ""
-
-#: patterns/hero-studio.php:32
-msgid "Book a lesson"
 msgstr ""
 
 #: patterns/hero-studio.php:35
@@ -1714,6 +3082,154 @@ msgctxt "Pattern description"
 msgid "Four tutor cards: portrait, subject and a line of biography."
 msgstr ""
 
+#: patterns/language-contact.php
+msgctxt "Pattern title"
+msgid "Book a level check"
+msgstr ""
+
+#: patterns/language-contact.php
+msgctxt "Pattern description"
+msgid "Book a level check"
+msgstr ""
+
+#: patterns/language-contact.php:24
+msgid "Book a level check"
+msgstr ""
+
+#: patterns/language-contact.php:52
+msgid "Say hello"
+msgstr ""
+
+#: patterns/language-contact.php:54
+msgid "Start with a familiar topic in a video call."
+msgstr ""
+
+#: patterns/language-contact.php:62
+msgid "Try a task"
+msgstr ""
+
+#: patterns/language-contact.php:64
+msgid "Read a short note and explain what you would do next."
+msgstr ""
+
+#: patterns/language-contact.php:72
+msgid "Get a recommendation"
+msgstr ""
+
+#: patterns/language-contact.php:74
+msgid "Receive a level, a class time and a practice activity."
+msgstr ""
+
+#: patterns/language-courses.php
+msgctxt "Pattern title"
+msgid "English at your level"
+msgstr ""
+
+#: patterns/language-courses.php
+msgctxt "Pattern description"
+msgid "English at your level"
+msgstr ""
+
+#: patterns/language-courses.php:26
+msgid "English at your level"
+msgstr ""
+
+#: patterns/language-courses.php:28
+msgid "Use these everyday situations to choose a starting point."
+msgstr ""
+
+#: patterns/language-fees.php
+msgctxt "Pattern title"
+msgid "Choose a study rhythm"
+msgstr ""
+
+#: patterns/language-fees.php
+msgctxt "Pattern description"
+msgid "Choose a study rhythm"
+msgstr ""
+
+#: patterns/language-fees.php:24
+msgid "Choose a study rhythm"
+msgstr ""
+
+#: patterns/language-fees.php:26
+msgid "Books and conversation club are included for the term."
+msgstr ""
+
+#: patterns/language-fees.php:38
+msgid "Class times"
+msgstr ""
+
+#: patterns/language-fees.php:46
+msgid "Evenings · £160"
+msgstr ""
+
+#: patterns/language-fees.php:48
+msgid "Eight Tuesdays from 18:30 to 20:00."
+msgstr ""
+
+#: patterns/language-fees.php:56
+msgid "Intensive · £320"
+msgstr ""
+
+#: patterns/language-fees.php:58
+msgid "Two weeks of weekday morning classes."
+msgstr ""
+
+#: patterns/language-fees.php:66
+msgid "Private · £38"
+msgstr ""
+
+#: patterns/language-fees.php:68
+msgid "One 50-minute session on a topic you choose."
+msgstr ""
+
+#: patterns/language-tutors.php
+msgctxt "Pattern title"
+msgid "Meet your conversation partners"
+msgstr ""
+
+#: patterns/language-tutors.php
+msgctxt "Pattern description"
+msgid "Meet your conversation partners"
+msgstr ""
+
+#: patterns/language-tutors.php:24
+msgid "Meet your conversation partners"
+msgstr ""
+
+#: patterns/language-tutors.php:26
+msgid "Each tutor runs one small group and a weekly drop-in."
+msgstr ""
+
+#: patterns/language-tutors.php:38
+msgid "Weekly groups"
+msgstr ""
+
+#: patterns/language-tutors.php:46
+msgid "Rosa · First steps"
+msgstr ""
+
+#: patterns/language-tutors.php:48
+msgid "Build vocabulary with pictures and short dialogues."
+msgstr ""
+
+#: patterns/language-tutors.php:56
+msgid "Ali · Working English"
+msgstr ""
+
+#: patterns/language-tutors.php:58
+msgid "Rehearse meetings and presentations with a partner."
+msgstr ""
+
+#: patterns/language-tutors.php:66
+msgid "Eva · Exam practice"
+msgstr ""
+
+#: patterns/language-tutors.php:68
+msgid "Work on timing and clear answers in a mock speaking test."
+msgstr ""
+
 #: patterns/newsletter.php
 msgctxt "Pattern title"
 msgid "Term dates list"
@@ -1853,6 +3369,223 @@ msgstr ""
 msgid "per seat"
 msgstr ""
 
+#: patterns/school-about.php
+msgctxt "Pattern title"
+msgid "The school year outdoors"
+msgstr ""
+
+#: patterns/school-about.php
+msgctxt "Pattern description"
+msgid "The school year outdoors"
+msgstr ""
+
+#: patterns/school-about.php:24
+msgid "The school year outdoors"
+msgstr ""
+
+#: patterns/school-about.php:26
+msgid "Each term brings a new project for the whole school to share."
+msgstr ""
+
+#: patterns/school-about.php:46
+msgid "Autumn · Gather"
+msgstr ""
+
+#: patterns/school-about.php:48
+msgid "Collect seeds and label the garden beds."
+msgstr ""
+
+#: patterns/school-about.php:56
+msgid "Spring · Grow"
+msgstr ""
+
+#: patterns/school-about.php:58
+msgid "Start seedlings in the classroom and record their progress."
+msgstr ""
+
+#: patterns/school-about.php:66
+msgid "Summer · Share"
+msgstr ""
+
+#: patterns/school-about.php:68
+msgid "Invite families to the garden exhibition."
+msgstr ""
+
+#: patterns/school-admissions.php
+msgctxt "Pattern title"
+msgid "Joining our school"
+msgstr ""
+
+#: patterns/school-admissions.php
+msgctxt "Pattern description"
+msgid "Joining our school"
+msgstr ""
+
+#: patterns/school-admissions.php:24
+msgid "Joining our school"
+msgstr ""
+
+#: patterns/school-admissions.php:26
+msgid "We welcome enquiries throughout the year. Contact us for current places."
+msgstr ""
+
+#: patterns/school-admissions.php:38
+#: patterns/university-admissions.php:38
+msgid "How to get started"
+msgstr ""
+
+#: patterns/school-admissions.php:46
+msgid "Visit together"
+msgstr ""
+
+#: patterns/school-admissions.php:48
+msgid "Come for a Friday walk with our family liaison teacher."
+msgstr ""
+
+#: patterns/school-admissions.php:56
+msgid "Request a place"
+msgstr ""
+
+#: patterns/school-admissions.php:58
+msgid "Tell the office the year group and preferred starting term."
+msgstr ""
+
+#: patterns/school-admissions.php:66
+msgid "Settle in"
+msgstr ""
+
+#: patterns/school-admissions.php:68
+msgid "Join a short classroom visit before the first full day."
+msgstr ""
+
+#: patterns/school-classes.php
+msgctxt "Pattern title"
+msgid "Find your child’s year group"
+msgstr ""
+
+#: patterns/school-classes.php
+msgctxt "Pattern description"
+msgid "Find your child’s year group"
+msgstr ""
+
+#: patterns/school-classes.php:24
+msgid "Find your child’s year group"
+msgstr ""
+
+#: patterns/school-classes.php:26
+msgid "Small groups grow through stories, experiments and time outdoors."
+msgstr ""
+
+#: patterns/school-classes.php:40
+msgid "Year groups"
+msgstr ""
+
+#: patterns/school-classes.php:48
+msgid "Nursery · Ages 3–4"
+msgstr ""
+
+#: patterns/school-classes.php:50
+msgid "Play mornings in the garden and a quiet story corner."
+msgstr ""
+
+#: patterns/school-classes.php:58
+msgid "Infants · Ages 5–7"
+msgstr ""
+
+#: patterns/school-classes.php:60
+msgid "Daily reading partners, number games and creative play."
+msgstr ""
+
+#: patterns/school-classes.php:68
+msgid "Juniors · Ages 8–11"
+msgstr ""
+
+#: patterns/school-classes.php:70
+msgid "Longer projects, science club and a school play."
+msgstr ""
+
+#: patterns/school-contact.php
+msgctxt "Pattern title"
+msgid "Come for a Friday morning"
+msgstr ""
+
+#: patterns/school-contact.php
+msgctxt "Pattern description"
+msgid "Come for a Friday morning"
+msgstr ""
+
+#: patterns/school-contact.php:24
+msgid "Come for a Friday morning"
+msgstr ""
+
+#: patterns/school-contact.php:52
+#: patterns/school-contact.php:62
+msgid "09"
+msgstr ""
+
+#: patterns/school-contact.php:54
+msgid "15 · Welcome:Sign in at reception beside the main gate."
+msgstr ""
+
+#: patterns/school-contact.php:64
+msgid "30 · Classrooms:See a reading session and explore the garden."
+msgstr ""
+
+#: patterns/school-contact.php:72
+msgid "10"
+msgstr ""
+
+#: patterns/school-contact.php:74
+msgid "00 · Questions:Meet the admissions team over a cup of tea."
+msgstr ""
+
+#: patterns/school-teachers.php
+msgctxt "Pattern title"
+msgid "A familiar face at the gate"
+msgstr ""
+
+#: patterns/school-teachers.php
+msgctxt "Pattern description"
+msgid "A familiar face at the gate"
+msgstr ""
+
+#: patterns/school-teachers.php:24
+msgid "A familiar face at the gate"
+msgstr ""
+
+#: patterns/school-teachers.php:26
+msgid "Meet the adults who welcome children into school each morning."
+msgstr ""
+
+#: patterns/school-teachers.php:38
+#: patterns/studio-teachers.php:38
+msgid "Meet the team"
+msgstr ""
+
+#: patterns/school-teachers.php:46
+msgid "Ms Bell · Nursery"
+msgstr ""
+
+#: patterns/school-teachers.php:48
+msgid "Runs music circles and family settling-in mornings."
+msgstr ""
+
+#: patterns/school-teachers.php:56
+msgid "Mr Green · Infants"
+msgstr ""
+
+#: patterns/school-teachers.php:58
+msgid "Leads phonics workshops for children and carers."
+msgstr ""
+
+#: patterns/school-teachers.php:66
+msgid "Ms Shah · Juniors"
+msgstr ""
+
+#: patterns/school-teachers.php:68
+msgid "Coordinates the nature journal and school council."
+msgstr ""
+
 #: patterns/sidebar.php
 msgctxt "Pattern title"
 msgid "Sidebar"
@@ -1894,6 +3627,146 @@ msgctxt "Pattern description"
 msgid "Four counting figures on the soft ground."
 msgstr ""
 
+#: patterns/studio-about.php
+msgctxt "Pattern title"
+msgid "Three spaces under one roof"
+msgstr ""
+
+#: patterns/studio-about.php
+msgctxt "Pattern description"
+msgid "Three spaces under one roof"
+msgstr ""
+
+#: patterns/studio-about.php:24
+msgid "Three spaces under one roof"
+msgstr ""
+
+#: patterns/studio-about.php:26
+msgid "Come for a class or ask about independent practice time."
+msgstr ""
+
+#: patterns/studio-about.php:46
+msgid "Print room"
+msgstr ""
+
+#: patterns/studio-about.php:48
+msgid "A tabletop press, drying racks and water-based inks."
+msgstr ""
+
+#: patterns/studio-about.php:56
+msgid "Listening room"
+msgstr ""
+
+#: patterns/studio-about.php:58
+msgid "An upright piano and a quiet corner for recording."
+msgstr ""
+
+#: patterns/studio-about.php:66
+msgid "Drawing loft"
+msgstr ""
+
+#: patterns/studio-about.php:68
+msgid "North-facing windows, easels and shared paper stock."
+msgstr ""
+
+#: patterns/studio-contact.php
+msgctxt "Pattern title"
+msgid "Book studio time"
+msgstr ""
+
+#: patterns/studio-contact.php
+msgctxt "Pattern description"
+msgid "Book studio time"
+msgstr ""
+
+#: patterns/studio-contact.php:24
+msgid "Book studio time"
+msgstr ""
+
+#: patterns/studio-contact.php:52
+msgid "Group workshop"
+msgstr ""
+
+#: patterns/studio-contact.php:54
+msgid "Try a single class with materials provided."
+msgstr ""
+
+#: patterns/studio-contact.php:62
+msgid "Private tuition"
+msgstr ""
+
+#: patterns/studio-contact.php:64
+msgid "Request a one-hour session with a teacher."
+msgstr ""
+
+#: patterns/studio-contact.php:72
+msgid "Open bench"
+msgstr ""
+
+#: patterns/studio-contact.php:74
+msgid "Reserve a Sunday place to finish your own project."
+msgstr ""
+
+#: patterns/studio-teachers.php
+msgctxt "Pattern title"
+msgid "Artists at the workbench"
+msgstr ""
+
+#: patterns/studio-teachers.php
+msgctxt "Pattern description"
+msgid "Artists at the workbench"
+msgstr ""
+
+#: patterns/studio-teachers.php:24
+msgid "Artists at the workbench"
+msgstr ""
+
+#: patterns/studio-teachers.php:26
+msgid "Our teachers keep a studio practice alongside their classes."
+msgstr ""
+
+#: patterns/studio-teachers.php:46
+msgid "Nic · Printmaker"
+msgstr ""
+
+#: patterns/studio-teachers.php:48
+msgid "Works with layered shapes and hand-mixed inks."
+msgstr ""
+
+#: patterns/studio-teachers.php:56
+msgid "Bea · Composer"
+msgstr ""
+
+#: patterns/studio-teachers.php:58
+msgid "Builds songs from field recordings and found sounds."
+msgstr ""
+
+#: patterns/studio-teachers.php:66
+msgid "Lou · Illustrator"
+msgstr ""
+
+#: patterns/studio-teachers.php:68
+msgid "Leads location sketching and experimental drawing."
+msgstr ""
+
+#: patterns/studio-workshops.php
+msgctxt "Pattern title"
+msgid "Pick a workshop"
+msgstr ""
+
+#: patterns/studio-workshops.php
+msgctxt "Pattern description"
+msgid "Pick a workshop"
+msgstr ""
+
+#: patterns/studio-workshops.php:26
+msgid "Pick a workshop"
+msgstr ""
+
+#: patterns/studio-workshops.php:28
+msgid "All materials are included. Wear something you can get ink on."
+msgstr ""
+
 #: patterns/subjects.php
 msgctxt "Pattern title"
 msgid "Subjects"
@@ -1918,6 +3791,196 @@ msgstr ""
 #: patterns/testimonials.php:62
 #: patterns/testimonials.php:93
 msgid "Rated 5 out of 5"
+msgstr ""
+
+#: patterns/university-admissions.php
+msgctxt "Pattern title"
+msgid "From enquiry to enrolment"
+msgstr ""
+
+#: patterns/university-admissions.php
+msgctxt "Pattern description"
+msgid "From enquiry to enrolment"
+msgstr ""
+
+#: patterns/university-admissions.php:24
+msgid "From enquiry to enrolment"
+msgstr ""
+
+#: patterns/university-admissions.php:26
+msgid "Prepare your application in three stages. Confirm dates with your department."
+msgstr ""
+
+#: patterns/university-admissions.php:46
+msgid "October · Choose a course"
+msgstr ""
+
+#: patterns/university-admissions.php:48
+msgid "Read entry criteria and attend an open seminar."
+msgstr ""
+
+#: patterns/university-admissions.php:56
+msgid "January · Apply"
+msgstr ""
+
+#: patterns/university-admissions.php:58
+msgid "Send your statement, qualifications and reference."
+msgstr ""
+
+#: patterns/university-admissions.php:66
+msgid "June · Plan your arrival"
+msgstr ""
+
+#: patterns/university-admissions.php:68
+msgid "Confirm your place and arrange housing."
+msgstr ""
+
+#: patterns/university-campus.php
+msgctxt "Pattern title"
+msgid "A walk from the main gate"
+msgstr ""
+
+#: patterns/university-campus.php
+msgctxt "Pattern description"
+msgid "A walk from the main gate"
+msgstr ""
+
+#: patterns/university-campus.php:24
+msgid "A walk from the main gate"
+msgstr ""
+
+#: patterns/university-campus.php:26
+msgid "Allow an hour for this accessible route through the centre of campus."
+msgstr ""
+
+#: patterns/university-campus.php:38
+msgid "Tour stops"
+msgstr ""
+
+#: patterns/university-campus.php:46
+msgid "01 · The quadrangle"
+msgstr ""
+
+#: patterns/university-campus.php:48
+msgid "Meet your guide by the clock tower at the east entrance."
+msgstr ""
+
+#: patterns/university-campus.php:56
+msgid "02 · Teaching studios"
+msgstr ""
+
+#: patterns/university-campus.php:58
+msgid "See the project rooms and shared fabrication benches."
+msgstr ""
+
+#: patterns/university-campus.php:66
+msgid "03 · The library"
+msgstr ""
+
+#: patterns/university-campus.php:68
+msgid "Finish with a reading room tour and questions over tea."
+msgstr ""
+
+#: patterns/university-contact.php
+msgctxt "Pattern title"
+msgid "Plan a campus visit"
+msgstr ""
+
+#: patterns/university-contact.php
+msgctxt "Pattern description"
+msgid "Plan a campus visit"
+msgstr ""
+
+#: patterns/university-contact.php:24
+msgid "Plan a campus visit"
+msgstr ""
+
+#: patterns/university-contact.php:52
+msgid "Wednesday tours"
+msgstr ""
+
+#: patterns/university-contact.php:54
+msgid "Meet a student guide at the east entrance at 14:00."
+msgstr ""
+
+#: patterns/university-contact.php:62
+msgid "Saturday open day"
+msgstr ""
+
+#: patterns/university-contact.php:64
+msgid "Bring a guest to a department talk and housing tour."
+msgstr ""
+
+#: patterns/university-contact.php:72
+msgid "Remote visits"
+msgstr ""
+
+#: patterns/university-contact.php:74
+msgid "Ask for a video call with a student ambassador."
+msgstr ""
+
+#: patterns/university-faculty.php
+msgctxt "Pattern title"
+msgid "Research you can join"
+msgstr ""
+
+#: patterns/university-faculty.php
+msgctxt "Pattern description"
+msgid "Research you can join"
+msgstr ""
+
+#: patterns/university-faculty.php:24
+msgid "Research you can join"
+msgstr ""
+
+#: patterns/university-faculty.php:26
+msgid "Meet the teaching teams running undergraduate research groups."
+msgstr ""
+
+#: patterns/university-faculty.php:38
+msgid "Research groups"
+msgstr ""
+
+#: patterns/university-faculty.php:46
+msgid "The oral history lab"
+msgstr ""
+
+#: patterns/university-faculty.php:48
+msgid "Dr Patel leads interviews with local makers."
+msgstr ""
+
+#: patterns/university-faculty.php:56
+msgid "Energy systems"
+msgstr ""
+
+#: patterns/university-faculty.php:58
+msgid "Professor Ali studies storage for community power networks."
+msgstr ""
+
+#: patterns/university-faculty.php:66
+msgid "River ecology"
+msgstr ""
+
+#: patterns/university-faculty.php:68
+msgid "Dr Evans maps changes to the wetlands with students."
+msgstr ""
+
+#: patterns/university-programmes.php
+msgctxt "Pattern title"
+msgid "Degrees and departments"
+msgstr ""
+
+#: patterns/university-programmes.php
+msgctxt "Pattern description"
+msgid "Degrees and departments"
+msgstr ""
+
+#: patterns/university-programmes.php:24
+msgid "Degrees and departments"
+msgstr ""
+
+#: patterns/university-programmes.php:26
+msgid "Explore a subject before choosing a route into your first year."
 msgstr ""
 
 #: theme.json

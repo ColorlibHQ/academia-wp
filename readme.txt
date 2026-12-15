@@ -2,9 +2,9 @@
 
 Contributors: colorlib
 Requires at least: 6.6
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.1
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: education, blog, portfolio, full-site-editing, block-patterns, block-styles, template-editing, wide-blocks, accessibility-ready, translation-ready, custom-colors, custom-menu, custom-logo, featured-images, threaded-comments, one-column, two-columns, right-sidebar, left-sidebar, rtl-language-support, sticky-post, theme-options
@@ -18,7 +18,7 @@ Academia is a full-site-editing block theme built for teaching institutions: a
 course catalogue people can filter and search, instructor profiles, week-by-week
 curriculum outlines, admissions steps and enrolment pricing.
 
-Six one-click starter sites cover the shapes an education site actually takes —
+Six starter sites cover the shapes an education site actually takes —
 an online academy, a university, a primary school, a coding bootcamp, a language
 school and an arts studio. Each brings its own palette, typeface, home page,
 supporting pages and footer.
@@ -58,7 +58,7 @@ enhancement only removes the page load.
 
 = Blocks and editing =
 
-* 58 patterns: six starter heroes, course grids, subject tiles, curriculum outlines,
+* 41 inserter patterns including course grids, subject tiles, curriculum outlines,
   instructors, testimonials, statistics, fee tables, admissions steps, FAQs,
   calls to action and contact sections.
 * Nine whole-page starters for Home, Courses, Instructors, Fees, About,
@@ -77,9 +77,10 @@ enhancement only removes the page load.
 3. Academia creates a Home page and a Blog page and points Settings → Reading at
    them. If you already have a static front page, nothing is touched — an admin
    notice offers the setup as a one-click action instead.
-4. Optional: install Academia Library for the Course content type, then go to
-   Tools → Academia courses to create nine example courses.
-5. Optional: go to Appearance → Starter Sites to apply one of the six looks.
+4. Under Appearance → Starter Sites, preview a design. Enter your public
+   email or booking URL, choose your pages and publish when ready.
+5. Review the links under Finish your website. Demo courses are optional.
+   Install Academia Library before setup if you prefer a dedicated Course type.
 
 == Frequently Asked Questions ==
 
@@ -148,6 +149,9 @@ Poppins
   Licence: SIL Open Font License 1.1
   Source: https://github.com/itfoundry/Poppins
 
+Original education illustrations (assets/images/learning/*.svg)
+  Copyright 2026 Colorlib, GPLv2 or later.
+
 Feather icons (assets/images/icons/*.svg)
   Copyright (c) 2013-2023 Cole Bemis
   Licence: MIT
@@ -159,6 +163,13 @@ Photographs (assets/images/*.avif)
 
 == Changelog ==
 
+
+= 1.2.0 =
+* Choose one of six education designs with distinct homepages, navigation, footers and 28 supporting pages.
+* Preview your own name, logo, colours, type and main action on desktop or mobile. Choose sections or a single-page site.
+* Add up to three optional subject-specific examples using posts or Academia Library. Existing courses stay in place.
+* Edit pages directly from Finish your website. Undo the latest setup before editing. Repeated submissions do not duplicate pages.
+* Keep the editable course overview separate when a plugin owns the course archive.
 
 = 1.1.1 =
 * Update requests no longer name the site. WordPress's default User-Agent carries the site address; the update check and core's package download to updates.colorlib.com now send only the theme and WordPress versions, so the one-way site identifier is the only thing that tells installs apart.

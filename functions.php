@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'ACADEMIA_VERSION', '1.1.1' );
+define( 'ACADEMIA_VERSION', '1.2.0' );
 
 /**
  * Theme supports.
@@ -40,7 +40,7 @@ function academia_setup() {
 
 	// style.css is loaded in the editor canvas too, so classic content and the
 	// course cards look the same there as on the front end.
-	add_editor_style( 'style.css' );
+	add_editor_style( array( 'style.css', 'assets/css/education.css' ) );
 }
 add_action( 'after_setup_theme', 'academia_setup' );
 
@@ -49,6 +49,7 @@ add_action( 'after_setup_theme', 'academia_setup' );
  */
 function academia_enqueue_styles() {
 	wp_enqueue_style( 'academia-style', get_stylesheet_uri(), array(), ACADEMIA_VERSION );
+	wp_enqueue_style( 'academia-education', get_theme_file_uri( 'assets/css/education.css' ), array( 'academia-style' ), ACADEMIA_VERSION );
 }
 add_action( 'wp_enqueue_scripts', 'academia_enqueue_styles' );
 
@@ -300,6 +301,11 @@ add_filter( 'render_block_core/paragraph', 'academia_maybe_enqueue_counter', 10,
 require get_theme_file_path( 'inc/courses.php' );
 require get_theme_file_path( 'inc/front-page-setup.php' );
 require get_theme_file_path( 'inc/starter-sites.php' );
+require get_theme_file_path( 'inc/starter-import.php' );
+require get_theme_file_path( 'inc/starter-history.php' );
+require get_theme_file_path( 'inc/starter-preview.php' );
+require get_theme_file_path( 'inc/education.php' );
+require get_theme_file_path( 'inc/setup-wizard.php' );
 require get_theme_file_path( 'inc/forms.php' );
 require get_theme_file_path( 'inc/scheme.php' );
 require get_theme_file_path( 'inc/plugin-notice.php' );

@@ -230,9 +230,10 @@ function academia_get_courses( $args = array() ) {
 	if ( 'posts' === $source['slug'] ) {
 		$category = get_category_by_slug( 'courses' );
 
-		if ( $category ) {
-			$query_args['cat'] = $category->term_id;
+		if ( ! $category ) {
+			return array( 'items' => array(), 'total' => 0, 'pages' => 0 );
 		}
+		$query_args['cat'] = $category->term_id;
 	}
 
 	$query = new WP_Query( $query_args );
@@ -561,6 +562,9 @@ function academia_course_meta_row( $course ) {
  * @return string
  */
 function academia_course_price( $course ) {
+	if ( '' === $course['price'] && ! empty( $course['id'] ) && get_post_meta( $course['id'], '_academia_sample', true ) ) {
+		return '';
+	}
 	if ( $course['free'] ) {
 		return '<p class="academia-price academia-price-free">' . esc_html__( 'Free', 'academia' ) . '</p>';
 	}
@@ -1021,7 +1025,12 @@ function academia_course_browser_shortcode( $atts ) {
 	$atts = shortcode_atts( array(
 		'number'  => 9,
 		'columns' => 3,
+		'hide_empty' => '0',
 	), $atts, 'academia_course_browser' );
+
+	if ( '1' === $atts['hide_empty'] && ! academia_get_courses( array( 'number' => 1 ) )['items'] ) {
+		return '';
+	}
 
 	return academia_course_filter( array(
 		'number'  => absint( $atts['number'] ),
