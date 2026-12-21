@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'ACADEMIA_VERSION', '1.2.0' );
+define( 'ACADEMIA_VERSION', '1.2.1' );
 
 /**
  * Theme supports.
@@ -310,3 +310,5 @@ require get_theme_file_path( 'inc/forms.php' );
 require get_theme_file_path( 'inc/scheme.php' );
 require get_theme_file_path( 'inc/plugin-notice.php' );
 require get_theme_file_path( 'inc/updates.php' );
+
+require get_parent_theme_file_path( 'inc/showcase.php' );

@@ -4,6 +4,10 @@ All notable changes to Academia are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.1] — 2026-12-21
+
+- Add Appearance → Share your site. Administrators can opt in to a private Colorlib review, check status and withdraw without a plugin.
+
 ## [1.2.0] — 2026-12-15
 
 * Choose one of six education designs with distinct homepages, navigation, footers and 28 supporting pages.
